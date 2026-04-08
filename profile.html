@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الملف التعريفي - Nasaim Alenjas</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- =====================
+         Responsive Mobile Menu
+         ===================== -->
+    <style>
+        .menu-toggle {
+            display: none;
+            font-size: 28px;
+            cursor: pointer;
+            color: #fff;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 12px 20px;
+                position: relative;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            nav {
+                position: absolute;
+                top: 100%;
+                right: 0;
+                width: 100%;
+                background: rgba(0,0,0,0.95);
+                display: none;
+                flex-direction: column;
+                z-index: 999;
+            }
+
+            nav ul {
+                flex-direction: column;
+                gap: 0;
+                margin: 0;
+                padding: 0;
+            }
+
+            nav ul li {
+                padding: 15px 0;
+                text-align: center;
+                border-bottom: 1px solid rgba(255,255,255,0.1);
+            }
+
+            nav ul li:last-child {
+                border-bottom: none;
+            }
+
+            nav.active {
+                display: flex;
+            }
+        }
+    </style>
+</head>
+<body class="page-profile">
+
+<header>
+    <div class="logo">
+       <img src="شعار بالألوان.png" alt="شعار الشركة" width="70">
+    </div>
+
+    <!-- زر الثلاث خطوط للموبايل -->
+    <div class="menu-toggle">
+        <i class="fas fa-bars"></i>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="about.html">من نحن</a></li>
+            <li><a href="profile.html">الملف التعريفي</a></li>
+            <li><a href="services.html">خدماتنا</a></li>
+            <li><a href="clients.html">عملائنا</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="company-profile">
+    <div class="profile-cards">
+
+        <div class="profile-card">
+            <h1>نسائم الإنجاز</h1>
+        </div>
+
+        <div class="profile-card">
+            <h2>من فكرة بسيطة إلى نجاح مستدام… هذه قصتنا.</h2>
+        </div>
+
+        <div class="profile-card">
+            <h2> قصتنا</h2>
+            <p>💡 بدأت نسائم الانجاز في عام ٢٠١٢ برؤية واضحة نحو الجودة والتميز</p>
+            <p>🏆 واجهنا تحديات كثيرة، لكن الإصرار والالتزام بالمعايير قادانا لتحقيق إنجازات بارزة.</p>
+            <p>🌱 نحن نسعى دائمًا لتقديم حلول مبتكرة لعملائنا وبناء علاقات مبنية على الثقة.</p>
+        </div>
+
+        <div class="profile-card">
+            <h2>🎬 شاهد رحلتنا</h2>
+            <div class="video-box">
+                <iframe src="https://www.youtube.com/embed/VIDEO_ID"
+                        title="Company Video"
+                        allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <div class="profile-card">
+            <a href="The profail.pdf" class="download-btn" target="_blank">
+                تحميل الملف التعريفي (PDF)
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    جميع الحقوق محفوظة &copy; 2026 | <a href="index.html">Nasaim Alenjas</a>
+</footer>
+
+<!-- Floating Contact Widget -->
+<div class="contact-widget">
+  <div class="contact-toggle"><img src="تواصل.png" alt="" width="120" height="120"></div>
+  <div class="contact-content">
+    <h3>تواصل معنا</h3>
+    <p>مؤسسة نسائم الإنجاز</p>
+    <p>العنوان:الرياض-الرمال</p>
+    <p>الهاتف: +966 599906168</p>
+    <div class="contact-icons">
+      <a href="https://wa.me/966599906168" target="_blank" class="whatsapp" title="واتس آب"><i class="fab fa-whatsapp"></i></a>
+      <a href="https://www.instagram.com/nasaem.al_injaz?igsh=ZGh2bHBvN2h2NHc5&utm_source=qr" target="_blank" class="instagram" title="إنستقرام"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.linkedin.com/company/%D9%85%D8%A4%D8%B3%D8%B3%D8%A9-%D9%86%D8%B3%D8%A7%D8%A6%D9%85-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D8%A7%D8%B2-%D9%84%D9%84%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D9%88%D8%A7%D9%84%D8%B5%D9%8A%D8%A7%D9%86%D8%A9-nasaem-al-injaz/" target="_blank" class="linkedin" title="لينكدإن"><i class="fab fa-linkedin"></i></a>
+      <a href="https://www.facebook.com/share/16NirSMd41/?mibextid=wwXIfr" target="_blank" class="facebook" title="فيسبوك"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://snapchat.com/t/uurRE9Dj" target="_blank" class="snapchat" title="سناب"><i class="fab fa-snapchat-ghost"></i></a>
+      <a href="https://x.com/nisaem_1?s=21" target="_blank" class="x" title="X"><i class="fab fa-x-twitter"></i></a>
+      <a href="https://www.tiktok.com/@.nasaem.alinjaz?_r=1&_t=ZS-949ROt0Oy5A" target="_blank" class="tiktok" title="تيك توك"><i class="fab fa-tiktok"></i></a>
+      <a href="https://maps.app.goo.gl/LNuGmZdNjH3jzuK68?g_st=com.google.maps.preview.copy" target="_blank" class="googlemaps" title="موقعنا"><i class="fas fa-map-marker-alt"></i></a>
+    </div>
+  </div>
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+
+  // Floating Contact Widget
+  const widget = document.querySelector(".contact-widget");
+  const toggle = document.querySelector(".contact-toggle");
+  toggle.addEventListener("click", function() {
+    widget.classList.toggle("open");
+  });
+
+  // Hamburger Menu
+  const menuToggle = document.querySelector(".menu-toggle");
+  const nav = document.querySelector("nav");
+  menuToggle.addEventListener("click", function() {
+    nav.classList.toggle("active");
+  });
+
+});
+</script>
+</body>
+</html>
